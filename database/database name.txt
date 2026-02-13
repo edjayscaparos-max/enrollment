@@ -1,0 +1,10 @@
+database name: enrollment_db
+
+Admin:
+Username: admin
+Password: admin123
+
+Faculty:
+Username: toting
+Password: toting123
+
